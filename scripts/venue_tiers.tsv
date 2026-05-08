@@ -1,0 +1,659 @@
+# Venue tier list for the early-career-researcher ranking model.
+# Format: bucket<TAB>venue<TAB>tier
+# - bucket "*" applies to every bucket; bucket-specific entries override "*".
+# - venue strings are matched case-insensitively against OpenAlex
+#   primary_location.source.display_name (or biblio venue / WoS journal as fallback).
+# - tier is one of T1 / T2 / T3 / T4.
+# - Lines starting with # and blank lines are ignored.
+#
+# Coverage philosophy:
+#   T1 = field-defining flagship venue (only 2-5 per bucket)
+#   T2 = top selective venue in the bucket
+#   T3 = solid mid-tier specialty venue
+#   T4 = respectable but lower-selectivity venue
+#   anything not listed -> 0 points
+#
+# Edit freely. The scorer reads this file once per run.
+
+# ============================================================================
+# Global (applies to every bucket)
+# ============================================================================
+*	Nature	T1
+*	Science	T1
+*	Cell	T1
+*	Proceedings of the National Academy of Sciences	T1
+*	Nature Communications	T2
+*	Science Advances	T2
+*	National Science Review	T2
+*	Communications Physics	T3
+*	Communications Materials	T3
+*	Communications Engineering	T3
+*	Scientific Reports	T4
+*	iScience	T4
+*	PLoS ONE	T4
+
+# ============================================================================
+# Analog / mixed-signal / RF IC design
+# ============================================================================
+analog_mixed_signal_rf_ic_design	IEEE Journal of Solid-State Circuits	T1
+analog_mixed_signal_rf_ic_design	IEEE International Solid-State Circuits Conference	T1
+analog_mixed_signal_rf_ic_design	2022 IEEE International Solid- State Circuits Conference (ISSCC)	T1
+analog_mixed_signal_rf_ic_design	2023 IEEE International Solid- State Circuits Conference (ISSCC)	T1
+analog_mixed_signal_rf_ic_design	2024 IEEE International Solid-State Circuits Conference (ISSCC)	T1
+analog_mixed_signal_rf_ic_design	2025 IEEE International Solid-State Circuits Conference (ISSCC)	T1
+analog_mixed_signal_rf_ic_design	Nature Electronics	T1
+analog_mixed_signal_rf_ic_design	IEEE Transactions on Microwave Theory and Techniques	T2
+analog_mixed_signal_rf_ic_design	IEEE Symposium on VLSI Circuits	T2
+analog_mixed_signal_rf_ic_design	IEEE Symposium on VLSI Technology and Circuits	T2
+analog_mixed_signal_rf_ic_design	IEEE Custom Integrated Circuits Conference	T2
+analog_mixed_signal_rf_ic_design	IEEE Radio Frequency Integrated Circuits Symposium	T2
+analog_mixed_signal_rf_ic_design	IEEE Transactions on Circuits and Systems I: Regular Papers	T2
+analog_mixed_signal_rf_ic_design	IEEE Transactions on Very Large Scale Integration (VLSI) Systems	T3
+analog_mixed_signal_rf_ic_design	IEEE Transactions on Power Electronics	T3
+analog_mixed_signal_rf_ic_design	IEEE Transactions on Circuits and Systems II: Express Briefs	T3
+analog_mixed_signal_rf_ic_design	IEEE Transactions on Industrial Electronics	T3
+analog_mixed_signal_rf_ic_design	IEEE Solid-State Circuits Letters	T3
+analog_mixed_signal_rf_ic_design	IEEE Microwave and Wireless Components Letters	T3
+analog_mixed_signal_rf_ic_design	IEEE Microwave and Wireless Technology Letters	T3
+analog_mixed_signal_rf_ic_design	IEEE Open Journal of the Solid-State Circuits Society	T4
+analog_mixed_signal_rf_ic_design	Analog Integrated Circuits and Signal Processing	T4
+analog_mixed_signal_rf_ic_design	Microelectronics Journal	T4
+analog_mixed_signal_rf_ic_design	IEICE Electronics Express	T4
+
+# ============================================================================
+# Compute-in-memory / AI accelerator / chip design
+# ============================================================================
+compute_in_memory_ai_accelerator_chip_design	Nature Electronics	T1
+compute_in_memory_ai_accelerator_chip_design	IEEE Journal of Solid-State Circuits	T1
+compute_in_memory_ai_accelerator_chip_design	IEEE International Solid-State Circuits Conference	T1
+compute_in_memory_ai_accelerator_chip_design	2024 IEEE International Solid-State Circuits Conference (ISSCC)	T1
+compute_in_memory_ai_accelerator_chip_design	2025 IEEE International Solid-State Circuits Conference (ISSCC)	T1
+compute_in_memory_ai_accelerator_chip_design	IEEE/ACM International Symposium on Microarchitecture	T1
+compute_in_memory_ai_accelerator_chip_design	ACM/IEEE International Symposium on Computer Architecture	T1
+compute_in_memory_ai_accelerator_chip_design	IEEE International Symposium on High Performance Computer Architecture	T2
+compute_in_memory_ai_accelerator_chip_design	2024 ACM/IEEE 51st Annual International Symposium on Computer Architecture (ISCA)	T1
+compute_in_memory_ai_accelerator_chip_design	IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems	T2
+compute_in_memory_ai_accelerator_chip_design	IEEE Symposium on VLSI Technology and Circuits	T2
+compute_in_memory_ai_accelerator_chip_design	2024 ACM/IEEE 61st Design Automation Conference	T2
+compute_in_memory_ai_accelerator_chip_design	2025 62nd ACM/IEEE Design Automation Conference (DAC)	T2
+compute_in_memory_ai_accelerator_chip_design	Design Automation Conference	T2
+compute_in_memory_ai_accelerator_chip_design	IEEE Transactions on Very Large Scale Integration (VLSI) Systems	T3
+compute_in_memory_ai_accelerator_chip_design	IEEE Transactions on Circuits and Systems I: Regular Papers	T3
+compute_in_memory_ai_accelerator_chip_design	IEEE International Symposium on Circuits and Systems	T3
+compute_in_memory_ai_accelerator_chip_design	IEEE Solid-State Circuits Letters	T3
+compute_in_memory_ai_accelerator_chip_design	ACM Transactions on Embedded Computing Systems	T3
+compute_in_memory_ai_accelerator_chip_design	ACM Transactions on Design Automation of Electronic Systems	T3
+compute_in_memory_ai_accelerator_chip_design	IEEE Transactions on Circuits and Systems II: Express Briefs	T4
+compute_in_memory_ai_accelerator_chip_design	Microprocessors and Microsystems	T4
+compute_in_memory_ai_accelerator_chip_design	IEEE Embedded Systems Letters	T4
+
+# ============================================================================
+# Hardware security / PUF
+# ============================================================================
+hardware_security_puf	IEEE Symposium on Security and Privacy	T1
+hardware_security_puf	USENIX Security Symposium	T1
+hardware_security_puf	ACM Conference on Computer and Communications Security	T1
+hardware_security_puf	IEEE International Solid-State Circuits Conference	T1
+hardware_security_puf	IACR Transactions on Cryptographic Hardware and Embedded Systems	T2
+hardware_security_puf	IEEE Symposium on High-Performance Computer Architecture	T2
+hardware_security_puf	IEEE Symposium on VLSI Circuits	T2
+hardware_security_puf	IEEE Transactions on Information Forensics and Security	T2
+hardware_security_puf	IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems	T2
+hardware_security_puf	IEEE Transactions on Very Large Scale Integration (VLSI) Systems	T3
+hardware_security_puf	IEEE Transactions on Computers	T3
+hardware_security_puf	IEEE Transactions on Dependable and Secure Computing	T3
+hardware_security_puf	IEEE Transactions on Circuits and Systems I: Regular Papers	T3
+hardware_security_puf	Design Automation Conference	T3
+hardware_security_puf	IEEE Transactions on Emerging Topics in Computing	T4
+hardware_security_puf	IEEE Embedded Systems Letters	T4
+
+# ============================================================================
+# FPGA
+# ============================================================================
+fpga	ACM/SIGDA International Symposium on Field-Programmable Gate Arrays	T1
+fpga	IEEE Symposium on Field-Programmable Custom Computing Machines	T1
+fpga	IEEE International Conference on Field Programmable Logic and Applications	T2
+fpga	ACM Transactions on Reconfigurable Technology and Systems	T2
+fpga	IEEE Transactions on Very Large Scale Integration (VLSI) Systems	T2
+fpga	IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems	T2
+fpga	IEEE Transactions on Computers	T3
+fpga	IEEE Transactions on Parallel and Distributed Systems	T3
+fpga	Design Automation Conference	T3
+fpga	ACM Transactions on Design Automation of Electronic Systems	T3
+fpga	Microprocessors and Microsystems	T4
+fpga	IEEE Embedded Systems Letters	T4
+
+# ============================================================================
+# 2D materials & advanced semiconductor devices
+# ============================================================================
+2d_materials_advanced_semiconductor_devices	Nature	T1
+2d_materials_advanced_semiconductor_devices	Science	T1
+2d_materials_advanced_semiconductor_devices	Nature Electronics	T1
+2d_materials_advanced_semiconductor_devices	Nature Materials	T1
+2d_materials_advanced_semiconductor_devices	Nature Nanotechnology	T1
+2d_materials_advanced_semiconductor_devices	IEEE International Electron Devices Meeting	T1
+2d_materials_advanced_semiconductor_devices	2024 IEEE International Electron Devices Meeting (IEDM)	T1
+2d_materials_advanced_semiconductor_devices	2025 IEEE International Electron Devices Meeting (IEDM)	T1
+2d_materials_advanced_semiconductor_devices	Advanced Materials	T2
+2d_materials_advanced_semiconductor_devices	ACS Nano	T2
+2d_materials_advanced_semiconductor_devices	Nano Letters	T2
+2d_materials_advanced_semiconductor_devices	Advanced Functional Materials	T2
+2d_materials_advanced_semiconductor_devices	IEEE Symposium on VLSI Technology and Circuits	T2
+2d_materials_advanced_semiconductor_devices	IEEE Transactions on Electron Devices	T3
+2d_materials_advanced_semiconductor_devices	IEEE Electron Device Letters	T3
+2d_materials_advanced_semiconductor_devices	2D Materials	T3
+2d_materials_advanced_semiconductor_devices	Nanoscale	T3
+2d_materials_advanced_semiconductor_devices	Applied Physics Letters	T3
+2d_materials_advanced_semiconductor_devices	npj 2D Materials and Applications	T3
+2d_materials_advanced_semiconductor_devices	Journal of Applied Physics	T4
+2d_materials_advanced_semiconductor_devices	Solid-State Electronics	T4
+2d_materials_advanced_semiconductor_devices	Microelectronic Engineering	T4
+
+# ============================================================================
+# Chip thermal management
+# ============================================================================
+chip_thermal_management	Nature Electronics	T1
+chip_thermal_management	IEEE International Electron Devices Meeting	T1
+chip_thermal_management	International Journal of Heat and Mass Transfer	T2
+chip_thermal_management	Applied Thermal Engineering	T2
+chip_thermal_management	IEEE Transactions on Components Packaging and Manufacturing Technology	T2
+chip_thermal_management	IEEE Transactions on Electron Devices	T3
+chip_thermal_management	IEEE Electron Device Letters	T3
+chip_thermal_management	Journal of Heat Transfer	T3
+chip_thermal_management	Heat Transfer Engineering	T4
+chip_thermal_management	Thermal Science and Engineering Progress	T4
+
+# ============================================================================
+# Intelligent sensing / MEMS / tactile
+# ============================================================================
+intelligent_sensing_mems_tactile	Nature	T1
+intelligent_sensing_mems_tactile	Science	T1
+intelligent_sensing_mems_tactile	Nature Electronics	T1
+intelligent_sensing_mems_tactile	Nature Materials	T1
+intelligent_sensing_mems_tactile	Science Robotics	T1
+intelligent_sensing_mems_tactile	Advanced Materials	T2
+intelligent_sensing_mems_tactile	ACS Nano	T2
+intelligent_sensing_mems_tactile	Nano Energy	T2
+intelligent_sensing_mems_tactile	Advanced Functional Materials	T2
+intelligent_sensing_mems_tactile	Microsystems & Nanoengineering	T2
+intelligent_sensing_mems_tactile	IEEE International Conference on Micro Electro Mechanical Systems	T2
+intelligent_sensing_mems_tactile	Journal of Microelectromechanical Systems	T3
+intelligent_sensing_mems_tactile	Sensors and Actuators A: Physical	T3
+intelligent_sensing_mems_tactile	Sensors and Actuators B: Chemical	T3
+intelligent_sensing_mems_tactile	IEEE Sensors Journal	T3
+intelligent_sensing_mems_tactile	npj Flexible Electronics	T3
+intelligent_sensing_mems_tactile	Sensors	T4
+intelligent_sensing_mems_tactile	Measurement	T4
+
+# ============================================================================
+# Magnetism / spintronics / magnetic thin films
+# ============================================================================
+magnetism_spintronics_magnetic_thin_films	Nature	T1
+magnetism_spintronics_magnetic_thin_films	Science	T1
+magnetism_spintronics_magnetic_thin_films	Nature Materials	T1
+magnetism_spintronics_magnetic_thin_films	Nature Physics	T1
+magnetism_spintronics_magnetic_thin_films	Nature Nanotechnology	T1
+magnetism_spintronics_magnetic_thin_films	Nature Electronics	T1
+magnetism_spintronics_magnetic_thin_films	Physical Review Letters	T2
+magnetism_spintronics_magnetic_thin_films	Physical Review X	T2
+magnetism_spintronics_magnetic_thin_films	Advanced Materials	T2
+magnetism_spintronics_magnetic_thin_films	Physical Review B	T3
+magnetism_spintronics_magnetic_thin_films	Physical Review Applied	T3
+magnetism_spintronics_magnetic_thin_films	npj Spintronics	T3
+magnetism_spintronics_magnetic_thin_films	Applied Physics Letters	T3
+magnetism_spintronics_magnetic_thin_films	Journal of Applied Physics	T4
+magnetism_spintronics_magnetic_thin_films	Journal of Magnetism and Magnetic Materials	T4
+magnetism_spintronics_magnetic_thin_films	IEEE Magnetics Letters	T4
+magnetism_spintronics_magnetic_thin_films	IEEE Transactions on Magnetics	T4
+
+# ============================================================================
+# Quantum + semiconductor
+# ============================================================================
+quantum_semiconductor	Nature	T1
+quantum_semiconductor	Science	T1
+quantum_semiconductor	Nature Physics	T1
+quantum_semiconductor	Nature Materials	T1
+quantum_semiconductor	Nature Nanotechnology	T1
+quantum_semiconductor	Nature Electronics	T1
+quantum_semiconductor	Nature Photonics	T1
+quantum_semiconductor	Physical Review X	T2
+quantum_semiconductor	Physical Review Letters	T2
+quantum_semiconductor	PRX Quantum	T2
+quantum_semiconductor	npj Quantum Information	T2
+quantum_semiconductor	Quantum	T3
+quantum_semiconductor	Physical Review B	T3
+quantum_semiconductor	Physical Review Applied	T3
+quantum_semiconductor	Physical Review Research	T3
+quantum_semiconductor	Quantum Science and Technology	T3
+quantum_semiconductor	Applied Physics Letters	T4
+quantum_semiconductor	Journal of Applied Physics	T4
+
+# ============================================================================
+# Vacuum micro/nano electronics
+# ============================================================================
+vacuum_micro_nano_electronics	Nature Communications	T1
+vacuum_micro_nano_electronics	IEEE International Electron Devices Meeting	T1
+vacuum_micro_nano_electronics	Applied Physics Letters	T2
+vacuum_micro_nano_electronics	IEEE Transactions on Electron Devices	T2
+vacuum_micro_nano_electronics	IEEE Transactions on Plasma Science	T3
+vacuum_micro_nano_electronics	Journal of Vacuum Science & Technology B	T3
+vacuum_micro_nano_electronics	IEEE Electron Device Letters	T3
+vacuum_micro_nano_electronics	Vacuum	T4
+vacuum_micro_nano_electronics	Journal of Applied Physics	T4
+
+# ============================================================================
+# Wearable / flexible electronics
+# ============================================================================
+wearable_flexible_electronics	Nature	T1
+wearable_flexible_electronics	Science	T1
+wearable_flexible_electronics	Nature Electronics	T1
+wearable_flexible_electronics	Nature Materials	T1
+wearable_flexible_electronics	Nature Biomedical Engineering	T1
+wearable_flexible_electronics	Advanced Materials	T2
+wearable_flexible_electronics	Advanced Functional Materials	T2
+wearable_flexible_electronics	ACS Nano	T2
+wearable_flexible_electronics	Nano Energy	T2
+wearable_flexible_electronics	Energy & Environmental Science	T2
+wearable_flexible_electronics	Science Advances	T2
+wearable_flexible_electronics	npj Flexible Electronics	T3
+wearable_flexible_electronics	Advanced Electronic Materials	T3
+wearable_flexible_electronics	Advanced Science	T3
+wearable_flexible_electronics	Small	T3
+wearable_flexible_electronics	ACS Applied Materials & Interfaces	T4
+wearable_flexible_electronics	Flexible and Printed Electronics	T4
+wearable_flexible_electronics	Sensors	T4
+
+# ============================================================================
+# Machine learning for materials / science
+# ============================================================================
+machine_learning_for_materials_science	Nature	T1
+machine_learning_for_materials_science	Science	T1
+machine_learning_for_materials_science	Nature Machine Intelligence	T1
+machine_learning_for_materials_science	Nature Materials	T1
+machine_learning_for_materials_science	Nature Computational Science	T1
+machine_learning_for_materials_science	Annual Conference on Neural Information Processing Systems	T2
+machine_learning_for_materials_science	International Conference on Machine Learning	T2
+machine_learning_for_materials_science	International Conference on Learning Representations	T2
+machine_learning_for_materials_science	npj Computational Materials	T2
+machine_learning_for_materials_science	Chemical Science	T2
+machine_learning_for_materials_science	Journal of Chemical Theory and Computation	T3
+machine_learning_for_materials_science	Physical Review Materials	T3
+machine_learning_for_materials_science	Journal of Chemical Information and Modeling	T3
+machine_learning_for_materials_science	Machine Learning Science and Technology	T3
+machine_learning_for_materials_science	Computational Materials Science	T4
+
+# ============================================================================
+# Micro / nano robotics
+# ============================================================================
+micro_nano_robotics	Nature	T1
+micro_nano_robotics	Science	T1
+micro_nano_robotics	Science Robotics	T1
+micro_nano_robotics	Nature Communications	T2
+micro_nano_robotics	IEEE International Conference on Robotics and Automation	T2
+micro_nano_robotics	IEEE/RSJ International Conference on Intelligent Robots and Systems	T2
+micro_nano_robotics	Soft Robotics	T2
+micro_nano_robotics	Advanced Materials	T2
+micro_nano_robotics	Advanced Intelligent Systems	T3
+micro_nano_robotics	IEEE Robotics and Automation Letters	T3
+micro_nano_robotics	IEEE Transactions on Robotics	T3
+micro_nano_robotics	ACS Nano	T3
+micro_nano_robotics	The International Journal of Robotics Research	T3
+
+# ============================================================================
+# Biophotonics / biomedical imaging
+# ============================================================================
+biophotonics_biomedical_imaging	Nature	T1
+biophotonics_biomedical_imaging	Science	T1
+biophotonics_biomedical_imaging	Nature Photonics	T1
+biophotonics_biomedical_imaging	Nature Biomedical Engineering	T1
+biophotonics_biomedical_imaging	Nature Methods	T1
+biophotonics_biomedical_imaging	Light: Science & Applications	T2
+biophotonics_biomedical_imaging	Optica	T2
+biophotonics_biomedical_imaging	IEEE Transactions on Medical Imaging	T2
+biophotonics_biomedical_imaging	Photoacoustics	T2
+biophotonics_biomedical_imaging	Biomedical Optics Express	T3
+biophotonics_biomedical_imaging	Journal of Biomedical Optics	T3
+biophotonics_biomedical_imaging	Optics Express	T3
+biophotonics_biomedical_imaging	Optics Letters	T3
+biophotonics_biomedical_imaging	Medical Image Analysis	T3
+biophotonics_biomedical_imaging	IEEE Transactions on Biomedical Engineering	T3
+biophotonics_biomedical_imaging	Journal of Biophotonics	T4
+
+# ============================================================================
+# Display / imaging / AR-VR
+# ============================================================================
+display_imaging_ar_vr	Nature	T1
+display_imaging_ar_vr	Science	T1
+display_imaging_ar_vr	Nature Photonics	T1
+display_imaging_ar_vr	Nature Electronics	T1
+display_imaging_ar_vr	Nature Communications	T2
+display_imaging_ar_vr	Light: Science & Applications	T2
+display_imaging_ar_vr	Advanced Materials	T2
+display_imaging_ar_vr	IEEE Transactions on Visualization and Computer Graphics	T2
+display_imaging_ar_vr	ACM Transactions on Graphics	T2
+display_imaging_ar_vr	Optica	T2
+display_imaging_ar_vr	IEEE Transactions on Image Processing	T3
+display_imaging_ar_vr	Optics Express	T3
+display_imaging_ar_vr	Journal of Display Technology	T3
+display_imaging_ar_vr	IEEE/CVF Conference on Computer Vision and Pattern Recognition	T2
+display_imaging_ar_vr	IEEE/CVF International Conference on Computer Vision	T2
+display_imaging_ar_vr	European Conference on Computer Vision	T2
+display_imaging_ar_vr	IEEE Transactions on Pattern Analysis and Machine Intelligence	T2
+display_imaging_ar_vr	SID Symposium Digest of Technical Papers	T2
+display_imaging_ar_vr	Journal of the Society for Information Display	T3
+display_imaging_ar_vr	IEEE Electron Device Letters	T3
+display_imaging_ar_vr	IEEE Transactions on Electron Devices	T3
+display_imaging_ar_vr	Applied Physics Letters	T3
+display_imaging_ar_vr	ACS Photonics	T3
+display_imaging_ar_vr	Optics Letters	T4
+display_imaging_ar_vr	Displays	T4
+
+# ============================================================================
+# Nanophotonics / metasurface / plasmonics
+# ============================================================================
+nanophotonics_metasurface_plasmonics	Nature	T1
+nanophotonics_metasurface_plasmonics	Science	T1
+nanophotonics_metasurface_plasmonics	Nature Photonics	T1
+nanophotonics_metasurface_plasmonics	Nature Materials	T1
+nanophotonics_metasurface_plasmonics	Nature Nanotechnology	T1
+nanophotonics_metasurface_plasmonics	Light: Science & Applications	T2
+nanophotonics_metasurface_plasmonics	Optica	T2
+nanophotonics_metasurface_plasmonics	Advanced Materials	T2
+nanophotonics_metasurface_plasmonics	Nano Letters	T2
+nanophotonics_metasurface_plasmonics	ACS Nano	T2
+nanophotonics_metasurface_plasmonics	Physical Review Letters	T2
+nanophotonics_metasurface_plasmonics	ACS Photonics	T3
+nanophotonics_metasurface_plasmonics	Laser & Photonics Reviews	T3
+nanophotonics_metasurface_plasmonics	Nanophotonics	T3
+nanophotonics_metasurface_plasmonics	Optics Express	T3
+nanophotonics_metasurface_plasmonics	Optics Letters	T3
+nanophotonics_metasurface_plasmonics	Advanced Optical Materials	T3
+nanophotonics_metasurface_plasmonics	Journal of Optics	T4
+nanophotonics_metasurface_plasmonics	Optical Materials Express	T4
+
+# ============================================================================
+# Optical / photonic computing & AI
+# ============================================================================
+optical_photonic_computing_ai	Nature	T1
+optical_photonic_computing_ai	Science	T1
+optical_photonic_computing_ai	Nature Photonics	T1
+optical_photonic_computing_ai	Nature Electronics	T1
+optical_photonic_computing_ai	Nature Communications	T2
+optical_photonic_computing_ai	Light: Science & Applications	T2
+optical_photonic_computing_ai	Optica	T2
+optical_photonic_computing_ai	Science Advances	T2
+optical_photonic_computing_ai	Nature Machine Intelligence	T1
+optical_photonic_computing_ai	Laser & Photonics Reviews	T3
+optical_photonic_computing_ai	ACS Photonics	T3
+optical_photonic_computing_ai	Physical Review Applied	T3
+optical_photonic_computing_ai	Optics Express	T3
+optical_photonic_computing_ai	Optics Letters	T3
+optical_photonic_computing_ai	IEEE Journal of Selected Topics in Quantum Electronics	T3
+optical_photonic_computing_ai	Photonics Research	T3
+
+# ============================================================================
+# Optoelectronic chips / photonics / MW-photonics
+# ============================================================================
+optoelectronic_chips_photonics_mw_photonics	Nature	T1
+optoelectronic_chips_photonics_mw_photonics	Science	T1
+optoelectronic_chips_photonics_mw_photonics	Nature Photonics	T1
+optoelectronic_chips_photonics_mw_photonics	Nature Communications	T2
+optoelectronic_chips_photonics_mw_photonics	Light: Science & Applications	T2
+optoelectronic_chips_photonics_mw_photonics	Optica	T2
+optoelectronic_chips_photonics_mw_photonics	Laser & Photonics Reviews	T3
+optoelectronic_chips_photonics_mw_photonics	IEEE Journal of Quantum Electronics	T3
+optoelectronic_chips_photonics_mw_photonics	IEEE Journal of Selected Topics in Quantum Electronics	T3
+optoelectronic_chips_photonics_mw_photonics	Journal of Lightwave Technology	T3
+optoelectronic_chips_photonics_mw_photonics	IEEE Photonics Technology Letters	T3
+optoelectronic_chips_photonics_mw_photonics	Photonics Research	T3
+optoelectronic_chips_photonics_mw_photonics	Optics Express	T3
+optoelectronic_chips_photonics_mw_photonics	Optics Letters	T3
+optoelectronic_chips_photonics_mw_photonics	IEEE Photonics Journal	T4
+optoelectronic_chips_photonics_mw_photonics	Optical and Quantum Electronics	T4
+
+# ============================================================================
+# Photovoltaics / energy harvesting
+# ============================================================================
+photovoltaics_energy_harvesting	Nature	T1
+photovoltaics_energy_harvesting	Science	T1
+photovoltaics_energy_harvesting	Nature Energy	T1
+photovoltaics_energy_harvesting	Nature Materials	T1
+photovoltaics_energy_harvesting	Nature Photonics	T1
+photovoltaics_energy_harvesting	Joule	T2
+photovoltaics_energy_harvesting	Energy & Environmental Science	T2
+photovoltaics_energy_harvesting	Advanced Materials	T2
+photovoltaics_energy_harvesting	Advanced Energy Materials	T2
+photovoltaics_energy_harvesting	Nano Energy	T2
+photovoltaics_energy_harvesting	Cell Reports Physical Science	T3
+photovoltaics_energy_harvesting	Solar RRL	T3
+photovoltaics_energy_harvesting	Progress in Photovoltaics: Research and Applications	T3
+photovoltaics_energy_harvesting	Solar Energy Materials and Solar Cells	T3
+photovoltaics_energy_harvesting	ACS Energy Letters	T3
+photovoltaics_energy_harvesting	Solar Energy	T4
+photovoltaics_energy_harvesting	IEEE Journal of Photovoltaics	T4
+
+# ============================================================================
+# Optical fiber communication and sensing
+# ============================================================================
+optical_fiber_communication_and_sensing	Nature Photonics	T1
+optical_fiber_communication_and_sensing	Nature Communications	T2
+optical_fiber_communication_and_sensing	Light: Science & Applications	T2
+optical_fiber_communication_and_sensing	Optica	T2
+optical_fiber_communication_and_sensing	Optical Fiber Communication Conference	T2
+optical_fiber_communication_and_sensing	European Conference on Optical Communication	T2
+optical_fiber_communication_and_sensing	Journal of Lightwave Technology	T3
+optical_fiber_communication_and_sensing	Optics Express	T3
+optical_fiber_communication_and_sensing	Optics Letters	T3
+optical_fiber_communication_and_sensing	IEEE Photonics Technology Letters	T3
+optical_fiber_communication_and_sensing	Photonics Research	T3
+optical_fiber_communication_and_sensing	IEEE Sensors Journal	T3
+optical_fiber_communication_and_sensing	Optical Fiber Technology	T4
+optical_fiber_communication_and_sensing	Photonic Sensors	T4
+optical_fiber_communication_and_sensing	IEEE Photonics Journal	T4
+
+# ============================================================================
+# Photonics Integrated Circuits
+# ============================================================================
+photonics_integrated_circuits	Nature	T1
+photonics_integrated_circuits	Science	T1
+photonics_integrated_circuits	Nature Photonics	T1
+photonics_integrated_circuits	Nature Electronics	T1
+photonics_integrated_circuits	Nature Communications	T2
+photonics_integrated_circuits	Light: Science & Applications	T2
+photonics_integrated_circuits	Optica	T2
+photonics_integrated_circuits	Laser & Photonics Reviews	T3
+photonics_integrated_circuits	Journal of Lightwave Technology	T3
+photonics_integrated_circuits	IEEE Journal of Selected Topics in Quantum Electronics	T3
+photonics_integrated_circuits	Optics Express	T3
+photonics_integrated_circuits	Optics Letters	T3
+photonics_integrated_circuits	Photonics Research	T3
+photonics_integrated_circuits	APL Photonics	T3
+photonics_integrated_circuits	IEEE Photonics Technology Letters	T4
+photonics_integrated_circuits	IEEE Photonics Journal	T4
+
+# ============================================================================
+# Power electronics & wide-bandgap devices
+# ============================================================================
+power_electronics_wide_bandgap_devices	Nature Electronics	T1
+power_electronics_wide_bandgap_devices	IEEE International Electron Devices Meeting	T1
+power_electronics_wide_bandgap_devices	IEEE Transactions on Power Electronics	T2
+power_electronics_wide_bandgap_devices	IEEE International Solid-State Circuits Conference	T2
+power_electronics_wide_bandgap_devices	IEEE Symposium on VLSI Technology and Circuits	T2
+power_electronics_wide_bandgap_devices	IEEE Transactions on Electron Devices	T3
+power_electronics_wide_bandgap_devices	IEEE Electron Device Letters	T3
+power_electronics_wide_bandgap_devices	IEEE Journal of Emerging and Selected Topics in Power Electronics	T3
+power_electronics_wide_bandgap_devices	Applied Physics Letters	T3
+power_electronics_wide_bandgap_devices	IEEE Transactions on Industrial Electronics	T4
+power_electronics_wide_bandgap_devices	IEEE Power Electronics Letters	T4
+power_electronics_wide_bandgap_devices	IEEE Journal of the Electron Devices Society	T4
+
+# ============================================================================
+# Antennas, radar & RF/microwave systems
+# ============================================================================
+antennas_radar_rf_microwave_systems	IEEE Transactions on Antennas and Propagation	T2
+antennas_radar_rf_microwave_systems	IEEE Transactions on Microwave Theory and Techniques	T2
+antennas_radar_rf_microwave_systems	IEEE Journal of Solid-State Circuits	T1
+antennas_radar_rf_microwave_systems	IEEE International Solid-State Circuits Conference	T1
+antennas_radar_rf_microwave_systems	IEEE Transactions on Radar Systems	T3
+antennas_radar_rf_microwave_systems	IEEE Antennas and Wireless Propagation Letters	T3
+antennas_radar_rf_microwave_systems	IEEE Microwave and Wireless Technology Letters	T3
+antennas_radar_rf_microwave_systems	IEEE Microwave Magazine	T3
+antennas_radar_rf_microwave_systems	IEEE Transactions on Aerospace and Electronic Systems	T3
+antennas_radar_rf_microwave_systems	IET Microwaves, Antennas & Propagation	T4
+antennas_radar_rf_microwave_systems	IEEE Access	T4
+
+# ============================================================================
+# Wireless communication & networks
+# ============================================================================
+wireless_communication_networks	IEEE Journal on Selected Areas in Communications	T1
+wireless_communication_networks	IEEE/ACM Transactions on Networking	T1
+wireless_communication_networks	ACM SIGCOMM Conference	T1
+wireless_communication_networks	USENIX Symposium on Networked Systems Design and Implementation	T1
+wireless_communication_networks	ACM International Conference on Mobile Computing and Networking	T1
+wireless_communication_networks	IEEE Transactions on Wireless Communications	T2
+wireless_communication_networks	IEEE Transactions on Communications	T2
+wireless_communication_networks	IEEE Transactions on Mobile Computing	T2
+wireless_communication_networks	IEEE INFOCOM	T2
+wireless_communication_networks	IEEE Transactions on Information Theory	T2
+wireless_communication_networks	IEEE Communications Magazine	T3
+wireless_communication_networks	IEEE Wireless Communications	T3
+wireless_communication_networks	IEEE Transactions on Vehicular Technology	T3
+wireless_communication_networks	IEEE Network	T3
+wireless_communication_networks	IEEE Communications Letters	T4
+wireless_communication_networks	IEEE Wireless Communications Letters	T4
+
+# ============================================================================
+# Power systems / smart grid
+# ============================================================================
+power_systems_smart_grid	IEEE Transactions on Power Systems	T2
+power_systems_smart_grid	IEEE Transactions on Smart Grid	T2
+power_systems_smart_grid	IEEE Transactions on Sustainable Energy	T2
+power_systems_smart_grid	IEEE Transactions on Industrial Informatics	T3
+power_systems_smart_grid	IEEE Transactions on Power Delivery	T3
+power_systems_smart_grid	Applied Energy	T3
+power_systems_smart_grid	IEEE Transactions on Industry Applications	T3
+power_systems_smart_grid	IEEE Power and Energy Magazine	T3
+power_systems_smart_grid	International Journal of Electrical Power & Energy Systems	T4
+power_systems_smart_grid	Electric Power Systems Research	T4
+
+# ============================================================================
+# AI/ML algorithms & applications
+# ============================================================================
+ai_ml_algorithms_applications	Annual Conference on Neural Information Processing Systems	T1
+ai_ml_algorithms_applications	International Conference on Machine Learning	T1
+ai_ml_algorithms_applications	International Conference on Learning Representations	T1
+ai_ml_algorithms_applications	IEEE/CVF Conference on Computer Vision and Pattern Recognition	T1
+ai_ml_algorithms_applications	IEEE/CVF International Conference on Computer Vision	T1
+ai_ml_algorithms_applications	European Conference on Computer Vision	T1
+ai_ml_algorithms_applications	Annual Meeting of the Association for Computational Linguistics	T1
+ai_ml_algorithms_applications	IEEE Transactions on Pattern Analysis and Machine Intelligence	T1
+ai_ml_algorithms_applications	Nature Machine Intelligence	T1
+ai_ml_algorithms_applications	Conference on Empirical Methods in Natural Language Processing	T2
+ai_ml_algorithms_applications	AAAI Conference on Artificial Intelligence	T2
+ai_ml_algorithms_applications	International Joint Conference on Artificial Intelligence	T2
+ai_ml_algorithms_applications	ACM SIGKDD International Conference on Knowledge Discovery and Data Mining	T2
+ai_ml_algorithms_applications	Journal of Machine Learning Research	T2
+ai_ml_algorithms_applications	IEEE Transactions on Image Processing	T3
+ai_ml_algorithms_applications	IEEE Transactions on Neural Networks and Learning Systems	T3
+ai_ml_algorithms_applications	Pattern Recognition	T3
+ai_ml_algorithms_applications	IEEE Transactions on Knowledge and Data Engineering	T3
+ai_ml_algorithms_applications	Neural Networks	T3
+ai_ml_algorithms_applications	Neurocomputing	T4
+ai_ml_algorithms_applications	Expert Systems with Applications	T4
+
+# ============================================================================
+# Cybersecurity / cryptography (non-hardware)
+# ============================================================================
+cybersecurity_cryptography_non_hardware	IEEE Symposium on Security and Privacy	T1
+cybersecurity_cryptography_non_hardware	USENIX Security Symposium	T1
+cybersecurity_cryptography_non_hardware	ACM Conference on Computer and Communications Security	T1
+cybersecurity_cryptography_non_hardware	Network and Distributed System Security Symposium	T1
+cybersecurity_cryptography_non_hardware	Annual International Cryptology Conference	T1
+cybersecurity_cryptography_non_hardware	International Conference on the Theory and Applications of Cryptographic Techniques	T1
+cybersecurity_cryptography_non_hardware	IEEE Transactions on Information Forensics and Security	T2
+cybersecurity_cryptography_non_hardware	IEEE Transactions on Dependable and Secure Computing	T2
+cybersecurity_cryptography_non_hardware	IACR Transactions on Symmetric Cryptology	T2
+cybersecurity_cryptography_non_hardware	Journal of Cryptology	T2
+cybersecurity_cryptography_non_hardware	Computers & Security	T3
+cybersecurity_cryptography_non_hardware	Designs, Codes and Cryptography	T3
+
+# ============================================================================
+# Acoustics / ultrasound / phononic (non-medical)
+# ============================================================================
+acoustics_ultrasound_phononic_non_medical	Nature Communications	T1
+acoustics_ultrasound_phononic_non_medical	Physical Review Letters	T1
+acoustics_ultrasound_phononic_non_medical	Physical Review X	T1
+acoustics_ultrasound_phononic_non_medical	Physical Review Applied	T2
+acoustics_ultrasound_phononic_non_medical	Applied Physics Letters	T2
+acoustics_ultrasound_phononic_non_medical	IEEE Transactions on Ultrasonics, Ferroelectrics, and Frequency Control	T2
+acoustics_ultrasound_phononic_non_medical	The Journal of the Acoustical Society of America	T3
+acoustics_ultrasound_phononic_non_medical	Ultrasonics	T3
+acoustics_ultrasound_phononic_non_medical	Mechanical Systems and Signal Processing	T3
+acoustics_ultrasound_phononic_non_medical	Wave Motion	T4
+acoustics_ultrasound_phononic_non_medical	Journal of Sound and Vibration	T4
+
+# ============================================================================
+# EDA / chip-design tooling (non-AI)
+# ============================================================================
+eda_chip_design_tooling_non_ai	IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems	T1
+eda_chip_design_tooling_non_ai	Design Automation Conference	T1
+eda_chip_design_tooling_non_ai	2024 ACM/IEEE 61st Design Automation Conference	T1
+eda_chip_design_tooling_non_ai	2025 62nd ACM/IEEE Design Automation Conference (DAC)	T1
+eda_chip_design_tooling_non_ai	IEEE/ACM International Conference on Computer-Aided Design	T1
+eda_chip_design_tooling_non_ai	Design, Automation & Test in Europe Conference	T2
+eda_chip_design_tooling_non_ai	ACM/IEEE Asia and South Pacific Design Automation Conference	T2
+eda_chip_design_tooling_non_ai	ACM Transactions on Design Automation of Electronic Systems	T2
+eda_chip_design_tooling_non_ai	IEEE Transactions on Very Large Scale Integration (VLSI) Systems	T3
+eda_chip_design_tooling_non_ai	IEEE Transactions on Circuits and Systems I: Regular Papers	T3
+eda_chip_design_tooling_non_ai	Integration	T4
+eda_chip_design_tooling_non_ai	Microprocessors and Microsystems	T4
+
+# ============================================================================
+# Advanced packaging / heterogeneous integration
+# ============================================================================
+advanced_packaging_heterogeneous_integration	Nature Electronics	T1
+advanced_packaging_heterogeneous_integration	IEEE International Electron Devices Meeting	T1
+advanced_packaging_heterogeneous_integration	IEEE Electronic Components and Technology Conference	T2
+advanced_packaging_heterogeneous_integration	IEEE Transactions on Components Packaging and Manufacturing Technology	T2
+advanced_packaging_heterogeneous_integration	IEEE International Solid-State Circuits Conference	T2
+advanced_packaging_heterogeneous_integration	IEEE Transactions on Advanced Packaging	T3
+advanced_packaging_heterogeneous_integration	Microelectronics Reliability	T3
+advanced_packaging_heterogeneous_integration	Journal of Micromechanics and Microengineering	T3
+advanced_packaging_heterogeneous_integration	IEEE Transactions on Device and Materials Reliability	T4
+advanced_packaging_heterogeneous_integration	Microelectronic Engineering	T4
+
+# ============================================================================
+# Energy materials / electrochemistry / catalysis
+# ============================================================================
+energy_materials_electrochemistry_catalysis	Nature	T1
+energy_materials_electrochemistry_catalysis	Science	T1
+energy_materials_electrochemistry_catalysis	Nature Energy	T1
+energy_materials_electrochemistry_catalysis	Nature Catalysis	T1
+energy_materials_electrochemistry_catalysis	Nature Materials	T1
+energy_materials_electrochemistry_catalysis	Joule	T2
+energy_materials_electrochemistry_catalysis	Journal of the American Chemical Society	T2
+energy_materials_electrochemistry_catalysis	Angewandte Chemie International Edition	T2
+energy_materials_electrochemistry_catalysis	Energy & Environmental Science	T2
+energy_materials_electrochemistry_catalysis	Advanced Materials	T2
+energy_materials_electrochemistry_catalysis	Advanced Energy Materials	T2
+energy_materials_electrochemistry_catalysis	ACS Energy Letters	T3
+energy_materials_electrochemistry_catalysis	Chem	T2
+energy_materials_electrochemistry_catalysis	ACS Catalysis	T3
+energy_materials_electrochemistry_catalysis	Energy Storage Materials	T3
+energy_materials_electrochemistry_catalysis	Nano Energy	T3
+energy_materials_electrochemistry_catalysis	Chemical Engineering Journal	T4
+energy_materials_electrochemistry_catalysis	Journal of Power Sources	T4
+energy_materials_electrochemistry_catalysis	Electrochimica Acta	T4
+
+# ============================================================================
+# Others (heterogeneous bucket — only general top venues count)
+# ============================================================================
+others	Cell	T1
+others	Nature Methods	T1
+others	Nature Biomedical Engineering	T1
+others	Nature Medicine	T1
+others	The Lancet	T1
+others	Nature Biotechnology	T1
+others	Nature Reviews	T2
+others	PRX Quantum	T2
+others	Physical Review Letters	T2
